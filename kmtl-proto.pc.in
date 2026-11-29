@@ -1,0 +1,11 @@
+prefix=@PREFIX@
+exec_prefix=${prefix}
+libdir=@LIBDIR@
+includedir=@INCLUDEDIR@
+
+Name: kmtl-proto
+Description: VirtIO-Metal (kmtl) v1 wire protocol header and BAR4 SHM helper library
+Version: @VERSION@
+URL: https://github.com/kido-sh/kmtl-proto
+Cflags: -I${includedir}
+Libs: -L${libdir} -lkmtl_shm
