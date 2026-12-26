@@ -181,6 +181,8 @@ _Static_assert(sizeof(struct kmtl_cmd_set_scissors) == 16, "sizeof kmtl_cmd_set_
 _Static_assert(sizeof(struct kmtl_cmd_set_u32) == 16, "sizeof kmtl_cmd_set_u32");
 _Static_assert(sizeof(struct kmtl_cmd_set_depth_bias) == 24, "sizeof kmtl_cmd_set_depth_bias");
 _Static_assert(sizeof(struct kmtl_cmd_set_blend_color) == 24, "sizeof kmtl_cmd_set_blend_color");
+_Static_assert(KMTL_CMD_SET_VISIBILITY_RESULT_MODE == 54, "KMTL_CMD_SET_VISIBILITY_RESULT_MODE");
+_Static_assert(sizeof(struct kmtl_cmd_set_visibility_mode) == 32, "sizeof kmtl_cmd_set_visibility_mode");
 _Static_assert(sizeof(struct kmtl_cmd_draw_primitives) == 48, "sizeof kmtl_cmd_draw_primitives");
 _Static_assert(sizeof(struct kmtl_cmd_draw_indexed) == 64, "sizeof kmtl_cmd_draw_indexed");
 _Static_assert(sizeof(struct kmtl_cmd_draw_indirect) == 32, "sizeof kmtl_cmd_draw_indirect");
