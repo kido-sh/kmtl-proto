@@ -212,6 +212,20 @@ _Static_assert(sizeof(struct kmtl_uc_call) == 64, "sizeof kmtl_uc_call");
 _Static_assert(offsetof(struct kmtl_uc_call, in_ptr) == 40, "uc.in_ptr");
 _Static_assert(offsetof(struct kmtl_uc_call, out_ptr) == 56, "uc.out_ptr");
 
+/* ---- Hardware Raytracing Acceleration Structure Structs (all 8-byte aligned) ---- */
+_Static_assert(KMTL_FEAT_RAYTRACING == (1u << 11), "KMTL_FEAT_RAYTRACING");
+_Static_assert(KMTL_OP_GET_ACCEL_BUILD_SIZES == 90, "KMTL_OP_GET_ACCEL_BUILD_SIZES");
+_Static_assert(KMTL_OP_CREATE_ACCEL_STRUCT == 91, "KMTL_OP_CREATE_ACCEL_STRUCT");
+_Static_assert(KMTL_OP_DESTROY_ACCEL_STRUCT == 92, "KMTL_OP_DESTROY_ACCEL_STRUCT");
+_Static_assert(KMTL_CMD_BEGIN_ACCEL_STRUCT == 90, "KMTL_CMD_BEGIN_ACCEL_STRUCT");
+_Static_assert(KMTL_CMD_BUILD_ACCEL_STRUCT == 91, "KMTL_CMD_BUILD_ACCEL_STRUCT");
+_Static_assert(KMTL_CMD_SET_COMPUTE_ACCEL_STRUCT == 92, "KMTL_CMD_SET_COMPUTE_ACCEL_STRUCT");
+_Static_assert(sizeof(struct kmtl_accel_tri_geom) == 72, "sizeof kmtl_accel_tri_geom");
+_Static_assert(sizeof(struct kmtl_accel_build_desc) == 48, "sizeof kmtl_accel_build_desc");
+_Static_assert(sizeof(struct kmtl_accel_sizes) == 32, "sizeof kmtl_accel_sizes");
+_Static_assert(sizeof(struct kmtl_cmd_build_accel_struct) == 80, "sizeof kmtl_cmd_build_accel_struct");
+_Static_assert(sizeof(struct kmtl_cmd_set_accel_struct) == 24, "sizeof kmtl_cmd_set_accel_struct");
+
 int main(void) {
   printf("kmtl_proto_abi_test: all C11 static_assert wire ABI checks passed (v%u)\n",
          KMTL_PROTO_VERSION);
